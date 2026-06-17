@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Binto Farms | Wholesale produce exchange, Corpus Christi TX</title>
+  <meta name="description" content="Binto Farms is a family-run wholesale produce distributor in Corpus Christi, Texas. Direct from farms to your plate, same-day shipping, 200+ fresh selections, GFS certified and PACA fair-trade." />
+  <meta name="theme-color" content="#3a5a47" />
+  <meta property="og:title" content="Binto Farms | Wholesale produce exchange" />
+  <meta property="og:description" content="Family-run wholesale produce distributor in Corpus Christi, Texas. Fresh fruit, vegetables and nuts with same-day shipping and free delivery within 50 miles." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 1. TICKER -->
+  <div class="ticker" aria-label="Produce market ticker">
+    <span class="ticker__label"><span class="ticker__dot" aria-hidden="true"></span>Live board</span>
+    <div class="ticker__track" aria-hidden="false">
+      <span class="ticker__item"><span class="ticker__up" aria-hidden="true">&#9650;</span><span class="ticker__sku">HEIRLOOM TOMATO</span> <span class="ticker__status">in season</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__sku">NAVEL ORANGE</span> <span class="ticker__status">steady</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__up" aria-hidden="true">&#9650;</span><span class="ticker__sku">TX PECAN</span> <span class="ticker__status">new crop</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__sku">ROMAINE</span> <span class="ticker__status">steady</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__live" aria-hidden="true"></span><span class="ticker__sku">HONEYCRISP</span> <span class="ticker__status">peak</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__sku">JALAPENO</span> <span class="ticker__status">steady</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__up" aria-hidden="true">&#9650;</span><span class="ticker__sku">BABY SPINACH</span> <span class="ticker__status">in season</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__sku">RED GRAPES</span> <span class="ticker__status">steady</span></span>
+      <span class="ticker__sep">/</span>
+      <!-- duplicate set for continuous loop -->
+      <span class="ticker__item"><span class="ticker__up" aria-hidden="true">&#9650;</span><span class="ticker__sku">HEIRLOOM TOMATO</span> <span class="ticker__status">in season</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__sku">NAVEL ORANGE</span> <span class="ticker__status">steady</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__up" aria-hidden="true">&#9650;</span><span class="ticker__sku">TX PECAN</span> <span class="ticker__status">new crop</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__sku">ROMAINE</span> <span class="ticker__status">steady</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__live" aria-hidden="true"></span><span class="ticker__sku">HONEYCRISP</span> <span class="ticker__status">peak</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__sku">JALAPENO</span> <span class="ticker__status">steady</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__up" aria-hidden="true">&#9650;</span><span class="ticker__sku">BABY SPINACH</span> <span class="ticker__status">in season</span></span>
+      <span class="ticker__sep">/</span>
+      <span class="ticker__item"><span class="ticker__sku">RED GRAPES</span> <span class="ticker__status">steady</span></span>
+      <span class="ticker__sep">/</span>
+    </div>
+  </div>
+
+  <!-- 2. HEADER -->
+  <header class="site-header" data-header>
+    <div class="wrap header-bar">
+      <a class="wordmark" href="index.html" aria-label="Binto Farms home">
+        <svg class="wordmark__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" fill="oklch(0.32 0.05 152)"></rect>
+          <path d="M16 7 C10 11 9 18 16 25 C23 18 22 11 16 7 Z" fill="oklch(0.80 0.15 80)"></path>
+          <path d="M16 9.5 L16 23" stroke="oklch(0.32 0.05 152)" stroke-width="1.4" fill="none"></path>
+          <path d="M16 14 L12.5 11.5 M16 17 L19.5 14.5 M16 20 L12.5 17.5" stroke="oklch(0.32 0.05 152)" stroke-width="1.1" fill="none" stroke-linecap="round"></path>
+        </svg>
+        <span class="wordmark__text">BINTO FARMS <span>/ exchange</span></span>
+      </a>
+      <nav class="primary-nav" id="primary-nav" data-nav aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="about.html">About</a>
+        <a href="index.html#values">Core values</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--solid btn--hide-mobile" href="contact.html">Request pricing</a>
+        <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 3. HERO -->
+    <section class="hero">
+      <svg class="hero__pattern" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1200 600">
+        <defs>
+          <pattern id="rows" width="1200" height="46" patternUnits="userSpaceOnUse">
+            <path d="M0 23 Q300 6 600 23 T1200 23" fill="none" stroke="oklch(0.42 0.04 152)" stroke-width="1"></path>
+          </pattern>
+        </defs>
+        <rect width="1200" height="600" fill="url(#rows)"></rect>
+        <line x1="200" y1="0" x2="200" y2="600" stroke="oklch(0.42 0.04 152)" stroke-width="0.6"></line>
+        <line x1="600" y1="0" x2="600" y2="600" stroke="oklch(0.42 0.04 152)" stroke-width="0.6"></line>
+        <line x1="1000" y1="0" x2="1000" y2="600" stroke="oklch(0.42 0.04 152)" stroke-width="0.6"></line>
+      </svg>
+      <div class="wrap">
+        <div class="hero__inner">
+          <span class="hero__tag reveal"><span class="ticker__live" aria-hidden="true"></span>Family-run since 2014 / Corpus Christi, TX</span>
+          <h1 class="reveal" data-delay="60">Fresh produce, handled like it matters.</h1>
+          <p class="hero__lede reveal" data-delay="120">Direct from farms to your plate. We move fruit, vegetables and nuts from grower to grocer, restaurant and distributor across 38 states, with same-day shipping and free delivery inside 50 miles.</p>
+
+          <div class="board reveal" data-delay="180" aria-label="Today's exchange board">
+            <div class="board__head">
+              <span>Exchange board / today</span>
+              <span class="live"><i aria-hidden="true"></i>Live</span>
+            </div>
+            <div class="board__grid">
+              <div class="board__cell">
+                <span class="k">Lots today</span>
+                <span class="v tnum" data-count="142">142</span>
+              </div>
+              <div class="board__cell">
+                <span class="k">Regions</span>
+                <span class="v tnum"><span data-count="38">38</span><small>states served</small></span>
+              </div>
+              <div class="board__cell">
+                <span class="k">Same-day cutoff</span>
+                <span class="v tnum">11:00<small>central time</small></span>
+              </div>
+              <div class="board__cell">
+                <span class="k">Active SKUs</span>
+                <span class="v tnum" data-count="214">214</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__actions reveal" data-delay="240">
+            <a class="btn btn--solid" href="catalog.html">Browse the catalog</a>
+            <a class="link-mono" href="contact.html">Talk to a buyer
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TRUST ROW -->
+    <section class="trust" aria-label="Credentials">
+      <div class="wrap" style="padding-inline:0;">
+        <div class="trust__grid" data-stagger>
+          <div class="trust__cell reveal">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1l7 3v5c0 4-3 6.5-7 8-4-1.5-7-4-7-8V4z" fill="none" stroke="currentColor" stroke-width="1.2"></path><path d="M5.5 9l2.2 2.2L12.5 6.5" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg>
+            <span><b>GFS</b> certified</span>
+          </div>
+          <div class="trust__cell reveal">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.5" fill="none" stroke="currentColor" stroke-width="1.2"></circle><path d="M5.5 9.5l2.2 2 4.8-5" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg>
+            <span><b>PACA</b> partner</span>
+          </div>
+          <div class="trust__cell reveal">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="2" y="4" width="14" height="10" fill="none" stroke="currentColor" stroke-width="1.2"></rect><path d="M5 8v2M9 7v3M13 8v2" stroke="currentColor" stroke-width="1.2"></path></svg>
+            <span><b>Cold-chain</b> verified</span>
+          </div>
+          <div class="trust__cell reveal">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v14M2 9h14" stroke="currentColor" stroke-width="1.2"></path><rect x="2" y="2" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.2"></rect></svg>
+            <span><b>200+</b> SKUs</span>
+          </div>
+          <div class="trust__cell reveal">
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="1" y="6" width="9" height="6" fill="none" stroke="currentColor" stroke-width="1.2"></rect><path d="M10 8h3l3 2v2h-6z" fill="none" stroke="currentColor" stroke-width="1.2"></path><circle cx="5" cy="13" r="1.4" fill="none" stroke="currentColor" stroke-width="1.2"></circle><circle cx="13" cy="13" r="1.4" fill="none" stroke="currentColor" stroke-width="1.2"></circle></svg>
+            <span><b>Same-day</b> shipping</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CATALOG PREVIEW TABLE -->
+    <section class="section" aria-labelledby="cat-head">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="num">02</span> / Catalog preview</span>
+          <h2 id="cat-head">What is on the board this week</h2>
+          <p>A working snapshot of fast-moving lots. Pack sizes, grades and seasonal status update as crops come in. The full sheet runs more than two hundred selections.</p>
+        </div>
+
+        <div class="table-frame reveal" data-delay="80">
+          <table class="spec">
+            <caption>Spec sheet / featured lots</caption>
+            <thead>
+              <tr>
+                <th scope="col">Product</th>
+                <th scope="col">Pack</th>
+                <th scope="col">Grade</th>
+                <th scope="col">Season</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="product">Heirloom tomato<span class="sku">SKU TOM-114</span></td>
+                <td class="num">10 lb flat</td>
+                <td>US No. 1</td>
+                <td>Jun to Sep</td>
+                <td><span class="pill pill--season"><i></i>In season</span></td>
+              </tr>
+              <tr>
+                <td class="product">Navel orange<span class="sku">SKU CIT-208</span></td>
+                <td class="num">40 lb carton</td>
+                <td>Fancy</td>
+                <td>Year round</td>
+                <td><span class="pill pill--steady"><i></i>Steady</span></td>
+              </tr>
+              <tr>
+                <td class="product">Texas pecan, halves<span class="sku">SKU NUT-061</span></td>
+                <td class="num">30 lb case</td>
+                <td>Grade A</td>
+                <td>Oct to Dec</td>
+                <td><span class="pill pill--new"><i></i>New crop</span></td>
+              </tr>
+              <tr>
+                <td class="product">Romaine hearts<span class="sku">SKU LEA-019</span></td>
+                <td class="num">12 ct pack</td>
+                <td>US No. 1</td>
+                <td>Year round</td>
+                <td><span class="pill pill--steady"><i></i>Steady</span></td>
+              </tr>
+              <tr>
+                <td class="product">Honeycrisp apple<span class="sku">SKU APP-077</span></td>
+                <td class="num">40 lb carton</td>
+                <td>X-Fancy</td>
+                <td>Sep to Feb</td>
+                <td><span class="pill pill--peak"><i></i>Peak</span></td>
+              </tr>
+              <tr>
+                <td class="product">Bell pepper, green<span class="sku">SKU PEP-132</span></td>
+                <td class="num">25 lb carton</td>
+                <td>US No. 1</td>
+                <td>Year round</td>
+                <td><span class="pill pill--steady"><i></i>Steady</span></td>
+              </tr>
+              <tr>
+                <td class="product">Baby spinach<span class="sku">SKU LEA-044</span></td>
+                <td class="num">4 lb case</td>
+                <td>Organic</td>
+                <td>Mar to Nov</td>
+                <td><span class="pill pill--season"><i></i>In season</span></td>
+              </tr>
+              <tr>
+                <td class="product">Red seedless grapes<span class="sku">SKU GRP-090</span></td>
+                <td class="num">18 lb lug</td>
+                <td>Fancy</td>
+                <td>Jul to Jan</td>
+                <td><span class="pill pill--steady"><i></i>Steady</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-foot reveal" data-delay="120">
+          <span>Showing 8 of 214 active selections. Prices on request.</span>
+          <a class="link-mono" href="catalog.html">See full catalog
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. STATS GRID -->
+    <section class="section section--tight" aria-labelledby="stats-head" style="background:var(--paper-2);border-block:1px solid var(--line);">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="num">03</span> / By the numbers</span>
+          <h2 id="stats-head">A distributor with a track record</h2>
+        </div>
+        <div class="stats" data-stagger>
+          <div class="stat reveal">
+            <div class="stat__num tnum" data-count="11">0</div>
+            <div class="stat__label">Years in business</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat__num tnum" data-count="1240">0</div>
+            <div class="stat__label">Wholesale partners</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat__num tnum" data-count="38">0</div>
+            <div class="stat__label">States served</div>
+          </div>
+          <div class="stat reveal">
+            <div class="stat__num tnum" data-count="64">0</div>
+            <div class="stat__label">Team members</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CREDIBILITY LIST -->
+    <section class="section" aria-labelledby="cred-head">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="num">04</span> / Why buyers stay</span>
+          <h2 id="cred-head">Your business deserves the best</h2>
+          <p>Five reasons procurement teams across the Gulf Coast and beyond route their produce through Binto.</p>
+        </div>
+        <ol class="numlist" data-stagger>
+          <li class="reveal">
+            <span class="idx tnum">01</span>
+            <div>
+              <h3>Top inspection ratings</h3>
+              <p>We hold the highest GFS food-safety inspection ratings, audited on a recurring schedule so the cold chain and handling never slip between visits.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="idx tnum">02</span>
+            <div>
+              <h3>A PACA fair-trade partner</h3>
+              <p>As a licensed PACA partner we trade under federal fair-practice rules, which means clean invoicing, honest grading and dependable payment terms on every lot.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="idx tnum">03</span>
+            <div>
+              <h3>A real code of fair business practices</h3>
+              <p>Fair federal wages and safer working conditions are written into how we operate, from the growers we partner with to the people on our own dock.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="idx tnum">04</span>
+            <div>
+              <h3>Cultural growing advice, field to market</h3>
+              <p>We share cultural and agronomic growing advice with our farm partners, so quality is set in the field and protected all the way to your market.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="idx tnum">05</span>
+            <div>
+              <h3>A recognized regional leader</h3>
+              <p>Buyers, growers and inspectors know the name. Binto is a recognized regional leader in fresh produce distribution along the Texas Gulf Coast.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 8. QUALITY QUOTE BAND -->
+    <section class="quote-band" aria-label="Company motto">
+      <div class="wrap">
+        <figure>
+          <blockquote class="reveal">Quality is the heart of our business, and our customers are the heartbeat.</blockquote>
+          <figcaption class="reveal" data-delay="80">The Binto Farms family, Corpus Christi</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 9. CORE VALUES -->
+    <section class="values section" id="values" aria-labelledby="values-head">
+      <svg class="values__pattern" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1200 500">
+        <g stroke="oklch(0.42 0.04 152)" stroke-width="0.7" fill="none">
+          <line x1="0" y1="125" x2="1200" y2="125"></line>
+          <line x1="0" y1="250" x2="1200" y2="250"></line>
+          <line x1="0" y1="375" x2="1200" y2="375"></line>
+          <line x1="300" y1="0" x2="300" y2="500"></line>
+          <line x1="600" y1="0" x2="600" y2="500"></line>
+          <line x1="900" y1="0" x2="900" y2="500"></line>
+        </g>
+      </svg>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="num">05</span> / Core values</span>
+          <h2 id="values-head">Grown with less, returned with care</h2>
+          <p>Doing this well means treating water, people and the land as part of the ledger, not an afterthought.</p>
+        </div>
+        <div class="values__grid" data-stagger>
+          <article class="value-panel reveal">
+            <span class="value-panel__glyph" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 26 26"><path d="M13 3c5 6 8 9 8 13a8 8 0 11-16 0c0-4 3-7 8-13z" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>
+            </span>
+            <span class="value-panel__metric tnum"><span data-count="90">90</span>%</span>
+            <h3>Less water used</h3>
+            <p>Our partner farms grow with up to 90% less water than conventional operations, drawing on drip irrigation and tighter field management.</p>
+            <div class="tagrow">Resource / water</div>
+          </article>
+          <article class="value-panel reveal">
+            <span class="value-panel__glyph" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 26 26"><circle cx="9" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.4"></circle><circle cx="17" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.4"></circle><path d="M3 21c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5M14 16c2.6.4 5 2.4 5 5" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>
+            </span>
+            <span class="value-panel__metric">Fair</span>
+            <h3>Fair trade for people</h3>
+            <p>We pay fair federal wages and hold safer working conditions across our network, the same standard we expect from every grower we partner with.</p>
+            <div class="tagrow">People / labor</div>
+          </article>
+          <article class="value-panel reveal">
+            <span class="value-panel__glyph" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 26 26"><path d="M4 20c0-7 6-13 13-13M17 7c0 7-6 13-13 13" fill="none" stroke="currentColor" stroke-width="1.4"></path><path d="M17 7l-5 1M17 7l-1 5" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>
+            </span>
+            <span class="value-panel__metric">Lower</span>
+            <h3>A smaller footprint</h3>
+            <p>Shorter routes, fuller trucks and regional sourcing keep a smaller carbon footprint every season as we lower the cost of getting food to market.</p>
+            <div class="tagrow">Planet / carbon</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. LOGISTICS STEPPER -->
+    <section class="section" aria-labelledby="logi-head">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="num">06</span> / Logistics</span>
+          <h2 id="logi-head">Four steps, field to your dock</h2>
+          <p>Every lot moves through the same controlled path. That is how a tomato picked this morning is on your line before service.</p>
+        </div>
+        <div class="stepper" data-stagger>
+          <div class="step reveal">
+            <span class="step__num tnum">01</span>
+            <span class="step__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M3 22h20M5 22V12l8-6 8 6v10" fill="none" stroke="currentColor" stroke-width="1.4"></path><path d="M3 16c4-2 6-2 10 0s6 2 10 0" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg></span>
+            <h3>Field</h3>
+            <p>Harvested at the right window by partner growers who follow our cultural growing advice.</p>
+            <span class="step__arrow" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6M5 2l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></span>
+          </div>
+          <div class="step reveal">
+            <span class="step__num tnum">02</span>
+            <span class="step__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="3" y="6" width="20" height="15" fill="none" stroke="currentColor" stroke-width="1.4"></rect><path d="M3 11h20M9 6v5M17 6v5" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg></span>
+            <h3>Pack house</h3>
+            <p>Sorted, graded and packed to spec, then logged against its SKU on the board.</p>
+            <span class="step__arrow" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6M5 2l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></span>
+          </div>
+          <div class="step reveal">
+            <span class="step__num tnum">03</span>
+            <span class="step__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M13 2v22M5 6l8 4 8-4M5 6v8l8 4 8-4V6" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg></span>
+            <h3>Cold chain</h3>
+            <p>Held and moved at temperature, verified end to end so freshness never breaks.</p>
+            <span class="step__arrow" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6M5 2l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></span>
+          </div>
+          <div class="step reveal">
+            <span class="step__num tnum">04</span>
+            <span class="step__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="8" width="13" height="9" fill="none" stroke="currentColor" stroke-width="1.4"></rect><path d="M15 11h4l4 3v3h-8z" fill="none" stroke="currentColor" stroke-width="1.4"></path><circle cx="7" cy="19" r="1.8" fill="none" stroke="currentColor" stroke-width="1.4"></circle><circle cx="18" cy="19" r="1.8" fill="none" stroke="currentColor" stroke-width="1.4"></circle></svg></span>
+            <h3>Your dock</h3>
+            <p>Same-day shipping with free delivery inside 50 miles of Corpus Christi.</p>
+            <span class="step__arrow" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CTA -->
+    <section class="cta-band" aria-labelledby="cta-head">
+      <svg class="cta-band__pattern" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1200 400">
+        <g stroke="oklch(0.42 0.04 152)" stroke-width="0.7" fill="none">
+          <line x1="0" y1="100" x2="1200" y2="100"></line>
+          <line x1="0" y1="200" x2="1200" y2="200"></line>
+          <line x1="0" y1="300" x2="1200" y2="300"></line>
+        </g>
+      </svg>
+      <div class="wrap">
+        <div class="cta-band__inner">
+          <span class="eyebrow" style="color:var(--marigold);"><span class="num">07</span> / Work with us</span>
+          <h2 id="cta-head" class="reveal">We stay on top of our industry by being experts in yours.</h2>
+          <p class="hero__lede reveal" data-delay="80">Tell us what you stock and how you move it. We will build a price sheet around your menu, your shelves or your routes.</p>
+          <div class="hero__actions reveal" data-delay="140">
+            <a class="btn btn--solid" href="contact.html">Request pricing</a>
+            <a class="btn btn--on-green" href="tel:+13463838098">Call (346) 383-8098</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="wordmark" href="index.html" aria-label="Binto Farms home">
+            <svg class="wordmark__mark footer-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" fill="oklch(0.32 0.05 152)"></rect>
+              <path d="M16 7 C10 11 9 18 16 25 C23 18 22 11 16 7 Z" fill="oklch(0.80 0.15 80)"></path>
+              <path d="M16 9.5 L16 23" stroke="oklch(0.32 0.05 152)" stroke-width="1.4" fill="none"></path>
+            </svg>
+            <span class="wordmark__text">BINTO FARMS <span>/ exchange</span></span>
+          </a>
+          <p>Family-run wholesale produce distribution since 2014. Direct from farms to your plate, across the Texas Gulf Coast and 38 states.</p>
+          <form class="signup footer-signup" data-signup novalidate>
+            <h4>Weekly market price sheet</h4>
+            <div class="signup__row">
+              <label for="footer-email" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Email address</label>
+              <input id="footer-email" type="email" name="email" placeholder="you@business.com" autocomplete="email" />
+              <button type="submit">Subscribe</button>
+            </div>
+            <p class="signup__msg" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="catalog.html">Full catalog</a></li>
+            <li><a href="index.html#values">Core values</a></li>
+            <li><a href="contact.html">Request pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="about.html#environmental">Environmental policy</a></li>
+            <li><a href="404.html">Terms of service</a></li>
+            <li><a href="404.html">Privacy notice</a></li>
+            <li><a href="catalog.html#shipping">Shipping and delivery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><span class="k">Phone</span><a href="tel:+13463838098">(346) 383-8098</a></li>
+            <li><span class="k">Email</span><a href="mailto:info@bintofarms.com">info@bintofarms.com</a></li>
+            <li><span class="k">Address</span><p>262 Mc Bride Ln,<br />Corpus Christi, TX 78408</p></li>
+            <li><span class="k">Hours</span><p>Mon to Fri, 9:00 to 19:00<br />Closed weekends</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>&copy; <span data-year>2026</span> Binto Farms. All rights reserved.</span>
+        <nav aria-label="Legal">
+          <a href="about.html#environmental">Environmental policy</a>
+          <a href="404.html">Terms</a>
+          <a href="404.html">Privacy</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
